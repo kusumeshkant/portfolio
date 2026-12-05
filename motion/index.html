@@ -64,7 +64,7 @@ nav ul a:hover{opacity:1}
 /* hero */
 #hero{display:flex;flex-direction:column;justify-content:center}
 #hero .eyebrow{margin-bottom:28px}
-#hero h1{font-size:clamp(56px,10vw,168px);max-width:9ch}
+#hero h1{font-size:clamp(40px,11vw,168px);max-width:9ch}
 #hero .lede{margin-top:30px;max-width:30rem;color:#c3d0de;font-size:18px}
 .ctas{display:flex;gap:14px;margin-top:36px;flex-wrap:wrap}
 .btn{position:relative;display:inline-flex;align-items:center;gap:10px;padding:15px 24px;border-radius:999px;border:1px solid var(--line);font-size:14px;font-weight:500;overflow:hidden;isolation:isolate;transition:color .4s,border-color .4s}
@@ -120,7 +120,7 @@ h2{font-size:clamp(46px,6.4vw,104px)}
 /* contact */
 #contact{display:flex;flex-direction:column;justify-content:center;padding-bottom:10vh}
 #contact h2{font-size:clamp(52px,8vw,140px);max-width:10ch}
-.email{display:inline-block;margin-top:44px;font-family:Fraunces,serif;font-weight:300;font-size:clamp(24px,3.4vw,52px);letter-spacing:-.02em;border-bottom:1px solid var(--line);padding-bottom:6px;user-select:all}
+.email{display:inline-block;margin-top:44px;font-family:Fraunces,serif;font-weight:300;font-size:clamp(24px,3.4vw,52px);letter-spacing:-.02em;border-bottom:1px solid var(--line);padding-bottom:6px;user-select:all;overflow-wrap:anywhere}
 .contacts{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:24px;margin-top:56px;max-width:860px;border-top:1px solid var(--line);padding-top:22px}
 .contacts a,.contacts div{display:block;font-size:14px;overflow-wrap:anywhere}
 .contacts .mono{display:block;margin-bottom:8px}
@@ -144,6 +144,8 @@ footer{position:relative;z-index:2;display:flex;justify-content:space-between;pa
   #hero{justify-content:flex-end;padding-bottom:16vh}
   .scrollcue{display:none}
   .role{padding:26px}
+  .email{font-size:clamp(18px,5.4vw,52px)}
+  #about .wrap{background:linear-gradient(180deg,rgba(5,8,15,0),rgba(5,8,15,.85) 18%);padding-top:40px}
 }
 @media (prefers-reduced-motion:reduce){.scrollcue i{animation:none}}
 </style>
@@ -413,7 +415,7 @@ const GRAIN = {
 
 // per-scene placement of the particle body: x, y, scale, rotY
 const PLACE = MOBILE
-  ? [[0, .75, .72, 0], [0, .8, .7, .3], [0, .2, .9, 0], [0, .9, .7, 0], [0, .55, 1, 0], [0, .8, .72, 0]]
+  ? [[0, .75, .72, 0], [0, 1.45, .48, .3], [0, .2, .9, 0], [0, .9, .7, 0], [0, .55, 1, 0], [0, .8, .72, 0]]
   : [[2.05, -.05, 1, -.14], [-2.35, 0, .98, .38], [0, -.35, 1, 0], [2.55, .05, 1.02, 0], [0, .62, 1, 0], [2.2, -.05, 1, -.14]];
 
 let renderer, scene, camera, pts, mat, composer, grain, bloom;
