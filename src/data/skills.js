@@ -1,5 +1,5 @@
 /**
- * Skills — taken from the current resume (Kusumesh_Resume.pdf).
+ * Skills — taken from the current resume (Kusumeshkant_Sharma_Senior_Flutter_Developer_Resume.pdf).
  * Grouped tags, Flutter first. No self-rated percentages.
  * `core: true` highlights the tools used most in production.
  */
